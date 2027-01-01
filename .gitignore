@@ -51,3 +51,6 @@ app.*.map.json
 key.properties
 *.jks
 *.keystore
+
+# Đồ thị graphify, mỗi máy tự sinh
+graphify-out/
