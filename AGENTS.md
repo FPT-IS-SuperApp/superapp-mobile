@@ -1,6 +1,6 @@
 # superapp-mobile
 
-App chủ của Super App: app Flutter để nhân viên đăng nhập, mở và chạy mini-app trong WebView. Chỉ làm Android 10 trở lên, chưa làm iOS (UX-1, còn chờ mentor trả lời M1, xem MT-5).
+App chủ của Super App: app Flutter để nhân viên đăng nhập, mở và chạy mini-app trong WebView. Chỉ làm Android 10 trở lên, chưa làm iOS (UX-1, QD-99).
 Cần clone `superapp-backend` cạnh repo này, vì bản gốc nghiệp vụ nằm ở đó.
 
 Repo chưa có app. Khung Flutter được dựng ở change `demo-local`, việc 1.1. Không tự chạy `flutter create` trước việc đó.
