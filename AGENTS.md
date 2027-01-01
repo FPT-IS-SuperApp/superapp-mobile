@@ -17,6 +17,7 @@ Repo chưa có app. Khung Flutter được dựng ở change `demo-local`, việ
 - Cài máy từ đầu: đọc `../superapp-backend/docs/onboarding.md`.
 - Gọi API: theo `openapi.yaml` của `superapp-backend`. Thiếu route thì đổi ở repo đó trước, không tự đoán kiểu dữ liệu.
 - Đụng bridge: đọc mục 3 trong `../superapp-web/openspec/changes/demo-local/design.md`, và SDK ở repo đó khi đã có. Bản gốc nằm ở đó, không tự đổi tên hàm, mã lỗi hay mẫu thông điệp ở đây.
+- Thiết kế tính năng, vòng đời mini-app, bridge: xem hình ở `docs/diagrams.md`, lấy mẫu theo bảng ở `docs/README.md`.
 - Vẽ hoặc sửa sơ đồ, kể cả trong `design.md`: đọc `../superapp-backend/specs/diagrams/README.md`. Chỉ dùng Mermaid trong `.md`.
 - Viết báo cáo review, pentest, hiệu năng, đối chiếu spec: file HTML trong `docs/audit-report/`, đọc `README.md` ở đó.
 
