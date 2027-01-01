@@ -17,7 +17,8 @@ Repo chưa có app. Khung Flutter được dựng ở change `demo-local`, việ
 - Cài máy từ đầu: đọc `../superapp-backend/docs/onboarding.md`.
 - Gọi API: theo `openapi.yaml` của `superapp-backend`. Thiếu route thì đổi ở repo đó trước, không tự đoán kiểu dữ liệu.
 - Đụng bridge: đọc mục 3 trong `../superapp-web/openspec/changes/demo-local/design.md`, và SDK ở repo đó khi đã có. Bản gốc nằm ở đó, không tự đổi tên hàm, mã lỗi hay mẫu thông điệp ở đây.
-- Viết báo cáo review, pentest, hiệu năng, đối chiếu spec: đặt ở `docs/audit-report/`, đọc `README.md` trong đó.
+- Vẽ hoặc sửa sơ đồ, kể cả trong `design.md`: đọc `../superapp-backend/specs/diagrams/README.md`. Chỉ dùng Mermaid trong `.md`.
+- Viết báo cáo review, pentest, hiệu năng, đối chiếu spec: file HTML trong `docs/audit-report/`, đọc `README.md` ở đó.
 
 ## Kiến trúc và chỗ đặt code
 
@@ -85,7 +86,7 @@ node --test scripts/*.test.mjs
 
 Code PR có change thì thêm `node scripts/check-trace.mjs --change <tên>`. Trước khi mở PR, chạy skill `review-pr`.
 CI của repo này không có `specs/`, nên mã chỉ được đối chiếu đủ khi chạy trên máy có `../superapp-backend`. Thấy "CHƯA KIỂM được mã" thì chưa xong.
-`scripts/check-trace.mjs`, `.agents/roles/`, skill `review-pr` và `ship-sprint` có bản gốc ở `superapp-backend`. Sửa ở đó rồi chép sang.
+`scripts/check-trace.mjs`, `.github/workflows/spec-check.yml`, `.agents/roles/`, `openspec/schemas/superapp/`, `docs/audit-report/_template.html`, skill `review-pr` và `ship-sprint` có bản gốc ở `superapp-backend`. Sửa ở đó rồi chép sang.
 
 ## graphify
 

@@ -1,15 +1,26 @@
-# Báo cáo soát
+# Báo cáo kiểm tra
 
-Mỗi lần soát một file, tên `YYYY-MM-DD-<loại>.md`, ví dụ `2027-03-25-pentest.md`.
+Mỗi báo cáo một file HTML tự chứa, tên `YYYY-MM-DD-<loại>.html`, ví dụ `2027-04-10-pentest.html`. Cùng ngày có hai báo cáo cùng loại thì thêm phạm vi ở cuối: `2027-04-10-pentest-bridge.html`.
 
-| Loại | Dùng khi | Nội dung chính |
-|---|---|---|
-| `review` | Soát code hoặc kiến trúc ngoài phạm vi một PR | Lỗi theo mức, vị trí `file:dòng`, cách sửa |
-| `pentest` | Thử tấn công app, bridge, WebView | Đường tấn công, kết quả, cách tái hiện |
-| `hieu-nang` | Đo thời gian mở, bộ nhớ, dung lượng | Máy đo, bản Android, số đo, mã PERF được đối chiếu |
-| `doi-chieu-spec` | So app đang chạy với UC và AC | AC nào đạt, chưa đạt, chưa kiểm được |
+| Loại | Nội dung ở repo này |
+|---|---|
+| `review` | Soát code hoặc kiến trúc rộng hơn một PR. Soát từng PR thì ghi ngay trên PR |
+| `pentest` | Thử tấn công: App, bridge, WebView |
+| `hieu-nang` | Thời gian mở, bộ nhớ, dung lượng, so với nhóm PERF. Ghi máy đo và bản Android |
+| `doi-chieu-spec` | So `openspec/specs/` với code đang chạy và AC trong UC |
 
-- Đầu mỗi báo cáo ghi commit hoặc tag được soát, người soát, và phần chưa kiểm được.
-- Hai báo cáo cùng loại trong một ngày thì thêm hậu tố: `2027-03-25-pentest-bridge.md`.
-- Không chép token, khoá hay dữ liệu cá nhân vào báo cáo. Ghi vị trí và loại.
+## Cách viết
+
+1. Chép [_template.html](_template.html) thành file mới, đổi tên theo mẫu trên.
+2. Thay mọi chỗ trong `[ngoặc vuông]`. Giữ một khối kết quả đúng loại, xoá ba khối còn lại.
+3. Mở bằng trình duyệt để xem. GitHub chỉ hiện mã nguồn của file HTML, nên người đọc tải file về rồi mở, hoặc mở từ bản clone. Cần PDF thì in từ trình duyệt.
+
+## Luật
+
+- Giữ đủ: commit hoặc tag được kiểm, môi trường, người làm, lệnh đã chạy, phần chưa kiểm được.
+- Mỗi lỗi có mức (chặn, nặng, nhẹ), vị trí, hậu quả, cách sửa, và link issue hoặc PR sửa.
+- Repo này public: không ghi cách khai thác của lỗi chưa sửa.
+- Không chép bí mật, token hay dữ liệu cá nhân. Ảnh chụp màn hình cũng vậy.
+- Không nạp script, font hay CSS từ ngoài. Ảnh nhúng thẳng vào file, để báo cáo mở được khi không có mạng.
+- Nội dung lấy từ gói hoặc từ AI thì đổi `<`, `>` và `&` thành mã HTML trước khi dán.
 - Báo cáo không phải nơi sửa yêu cầu. Lỗi cần đổi hành vi thì mở spec PR.
