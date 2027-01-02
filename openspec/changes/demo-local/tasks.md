@@ -1,6 +1,6 @@
 # Tasks
 
-Chưa bắt đầu việc nào cho tới khi Phúc chốt các giả định trong `proposal.md`.
+Các giả định trong `proposal.md` đã chốt ngày 02/01/2027 (QD-107), được bắt đầu làm.
 
 ## 1. Thử WebView
 
