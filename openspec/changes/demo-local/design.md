@@ -71,4 +71,4 @@ Chia theo tính năng `auth`, `home`, `runtime`, `bridge`, `consent` như kiến
 
 ## Open Questions
 
-- Phúc chốt GD-4 và GD-9. Điện thoại dùng để demo là máy nào, Android bao nhiêu?
+- Điện thoại dùng để demo là máy nào, Android bao nhiêu?

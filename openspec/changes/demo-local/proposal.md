@@ -11,13 +11,13 @@ Buổi họp thứ Tư 06/01/2027 cần cho thấy app chủ mở được một
 - Nhận lời gọi SDK qua một cổng duy nhất, hỏi quyền người dùng trước khi trả dữ liệu.
 - Báo đúng lý do khi mini-app bị thu hồi hoặc không mở được.
 
-## Giả định chờ Phúc chốt
+## Giả định đã chốt
 
-Bảng đầy đủ GD-1 đến GD-7 nằm ở change `demo-local` trong `superapp-backend`. Repo này phụ thuộc GD-1, GD-2, GD-4 và GD-5, thêm một giả định riêng:
+Bảng đầy đủ GD-1 đến GD-7 nằm ở change `demo-local` trong `superapp-backend`. Repo này phụ thuộc GD-1, GD-2, GD-4 và GD-5, thêm một giả định riêng. Phúc đã chốt tất cả (QD-107), GD-9 theo QD-68:
 
 | Mã | Giả định | Lệch so với tài liệu |
 | --- | --- | --- |
-| GD-9 | Tên miền ảo đổi dấu chấm thành gạch ngang, ví dụ `https://vn-fpt-demo-reimbursement.invalid`. | QD-68, chờ câu 12 vòng 2 |
+| GD-9 | Tên miền ảo đổi dấu chấm thành gạch ngang, ví dụ `https://vn-fpt-demo-reimbursement.invalid`. | Không, theo QD-68 |
 
 ## Không làm trong change này
 
